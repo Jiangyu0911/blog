@@ -1,9 +1,6 @@
 ---
 layout: home
 list_title: 文章
-title: 首页
 ---
 
-欢迎来到 **BG6HMA 的博客**。
-
-**联系我**：[jiangyu@bg6hma.top](mailto:jiangyu@bg6hma.top)
+<p class="page-intro">做点自动化小工具 · 业余无线电 <strong>BG6HMA</strong> / <strong>K6EEE</strong> · 联系我 <a href="mailto:jiangyu@bg6hma.top">jiangyu@bg6hma.top</a></p>
