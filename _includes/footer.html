@@ -22,6 +22,12 @@
 
     {% include stats.html %}
 
+    <div class="fx-footer-rss">
+      <a href="{{ '/feed.xml' | relative_url }}" title="RSS 订阅" aria-label="RSS 订阅">
+        <svg class="svg-icon"><use xlink:href="{{ '/assets/minima-social-icons.svg#rss' | relative_url }}"></use></svg><span>RSS</span>
+      </a>
+    </div>
+
   </div>
 
 </footer>

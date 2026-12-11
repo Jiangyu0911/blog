@@ -589,6 +589,40 @@ html[data-theme="dark"] .fx-readtime {
   }
 }
 
+/* ---------- 页脚 RSS 小图标 ---------- */
+.fx-footer-rss {
+  margin-top: 10px;
+  text-align: center;
+}
+
+.fx-footer-rss a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #828282;
+  font-size: 13px;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.fx-footer-rss a:hover {
+  color: #d63a8b;
+}
+
+.fx-footer-rss .svg-icon {
+  width: 16px;
+  height: 16px;
+  fill: currentColor;
+}
+
+html[data-theme="dark"] .fx-footer-rss a {
+  color: var(--fx-muted);
+}
+
+html[data-theme="dark"] .fx-footer-rss a:hover {
+  color: var(--fx-accent-3);
+}
+
 /* ---------- 无障碍：尊重减少动效 ---------- */
 @media (prefers-reduced-motion: reduce) {
   html {
