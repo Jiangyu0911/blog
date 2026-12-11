@@ -1,5 +1,10 @@
 <header class="site-header" role="banner">
-  <div class="wrapper">
+  <div class="wrapper site-header-inner">
     <a class="site-title" rel="author" href="{{ "/" | relative_url }}">{{ site.title | escape }}</a>
+    <nav class="site-nav-simple">
+      <a href="{{ "/" | relative_url }}">首页</a>
+      <a href="{{ "/categories/" | relative_url }}">分类</a>
+      <a href="{{ "/feed.xml" | relative_url }}">RSS</a>
+    </nav>
   </div>
 </header>
