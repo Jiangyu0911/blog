@@ -29,3 +29,20 @@
 <!-- Cloudflare Web Analytics -->
 <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "74e29605f8ff47538cdb6813ad0a9f39"}'></script>
 <!-- End Cloudflare Web Analytics -->
+
+<script>
+(function () {
+  var scope = document.querySelector('.post-content, .page-content');
+  if (!scope) return;
+  var tables = scope.querySelectorAll('table');
+  for (var i = 0; i < tables.length; i++) {
+    var t = tables[i];
+    if (t.parentNode && t.parentNode.classList && t.parentNode.classList.contains('table-wrap')) continue;
+    var w = document.createElement('div');
+    w.className = 'table-wrap';
+    t.parentNode.insertBefore(w, t);
+    w.appendChild(t);
+  }
+})();
+</script>
+

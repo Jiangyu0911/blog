@@ -78,10 +78,39 @@
 .post-content pre {
   overflow-x: auto;
 }
-.post-content table {
-  display: block;
+/* 表格：窄屏横向滚动，不压成竖排单字 */
+.table-wrap {
   overflow-x: auto;
-  max-width: 100%;
+  -webkit-overflow-scrolling: touch;
+  margin: 1.4em 0;
+  padding-bottom: 2px;
+}
+.table-wrap table {
+  margin: 0;
+}
+.post-content table,
+.page-content table {
+  display: table;
+  width: auto;
+  min-width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95em;
+}
+.post-content th,
+.post-content td,
+.page-content th,
+.page-content td {
+  white-space: nowrap;
+  padding: 7px 12px;
+}
+.post-content thead th,
+.page-content thead th {
+  background: #f6f8fa;
+  font-weight: 600;
+}
+.post-content tbody tr:nth-child(even),
+.page-content tbody tr:nth-child(even) {
+  background: #fcfcfd;
 }
 .post-content {
   overflow-wrap: break-word;
@@ -198,5 +227,55 @@
   .cat-list li {
     flex-direction: column;
     gap: 2px;
+  }
+}
+
+/* ===== 版式细节 ===== */
+.post-header {
+  margin-bottom: 26px;
+}
+.post-title {
+  letter-spacing: 0.2px;
+}
+.post-content h2 {
+  margin-top: 2.2em;
+  padding-bottom: 0.25em;
+  border-bottom: 1px solid #ececec;
+}
+.post-content h3 {
+  margin-top: 1.6em;
+}
+.post-content hr {
+  margin: 2.4em 0;
+  border: 0;
+  border-top: 1px solid #ececec;
+}
+.post-content blockquote {
+  margin: 1.4em 0;
+  padding: 2px 0 2px 16px;
+  border-left: 3px solid #d0d7de;
+  color: #57606a;
+}
+.post-content ul,
+.post-content ol {
+  padding-left: 1.4em;
+}
+.post-content li {
+  margin: 0.35em 0;
+}
+.post-content p {
+  margin: 0 0 1.15em;
+}
+
+@media screen and (max-width: 600px) {
+  .post-content table,
+  .page-content table {
+    font-size: 0.9em;
+  }
+  .post-content th,
+  .post-content td,
+  .page-content th,
+  .page-content td {
+    padding: 6px 10px;
   }
 }
