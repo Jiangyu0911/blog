@@ -1,11 +1,11 @@
 ---
 layout: post
-title: "把博客部署到 GitHub Pages：江羽的建站记录"
+title: "把博客部署到 GitHub Pages：Jiangyu的建站记录"
 date: 2026-10-17 23:50:00 +0800
 categories: 折腾
 ---
 
-这是 **江羽** 的新博客，第一件正经事，就是把这套站点是怎么搭起来的记下来。
+这是 **Jiangyu** 的新博客，第一件正经事，就是把这套站点是怎么搭起来的记下来。
 
 ## 用到的三样东西
 
@@ -30,12 +30,12 @@ _posts/2026-10-17-hello.md     第一篇文章
 `_config.yml` 里指定主题：
 
 ```yaml
-title: 江羽的博客
-description: 江羽的折腾记录与随笔
+title: Jiangyu的博客
+description: Jiangyu的折腾记录与随笔
 url: "https://blog.bg6hma.top"
 theme: minima
 lang: zh-CN
-author: 江羽
+author: Jiangyu
 ```
 
 ### 3. 开启 GitHub Pages
@@ -84,6 +84,6 @@ categories: 折腾
 
 ---
 
-> **说明**：本文由 AI 生成，经 江羽 校对后发布。
+> **说明**：本文由 AI 生成，经 Jiangyu 校对后发布。
 
-73 de **江羽**。
+73 de **Jiangyu**。

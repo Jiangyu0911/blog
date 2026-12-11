@@ -6,7 +6,7 @@ categories:
   - 德语
 ---
 
-> **说明**：本文由 AI 生成，经 江羽 校对后发布。
+> **说明**：本文由 AI 生成，经 Jiangyu 校对后发布。
 
 > Wortschatz 是一款离线优先的德语词汇学习应用，Android 原生开发，采用 Kotlin + Jetpack Compose。
 > 本文介绍它的设计取舍、词库与发音的构建思路、学习算法，以及完整的使用方法。
